@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teegreen One-Way ANOVA + LSD Calculator | Free Online Statistical Analysis Tool</title>
+
+<meta name="description" content="Free One-Way ANOVA and LSD Calculator for students, researchers, lecturers, and data analysts. Calculate Mean ± SD, ANOVA table, F-value, P-value, F-critical, LSD test, and mean separation instantly online.">
+
+<meta name="keywords" content="One-Way ANOVA Calculator, ANOVA Calculator, LSD Calculator, Mean Separation, F-test Calculator, Statistical Analysis, Mean ± SD Calculator, Research Statistics, Agriculture Statistics, Fisheries Statistics, Biology Statistics">
+
+<meta name="author" content="Teegreen Tech">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://YOUR-DOMAIN-HERE/">
+
+<meta property="og:title" content="Teegreen One-Way ANOVA + LSD Calculator">
+
+<meta property="og:description" content="Perform One-Way ANOVA, LSD test, Mean ± SD, F-value, P-value and mean separation online for free.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://YOUR-DOMAIN-HERE/">
+
+<meta property="og:image" content="https://YOUR-DOMAIN-HERE/preview.png">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6289921034454603"
+crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<h1>
+Teegreen One-Way ANOVA + LSD Calculator
+</h1>
+
+
+<p>
+Analyze experimental data quickly using the <strong>Teegreen One-Way ANOVA + LSD Calculator</strong>. Calculate Mean ± SD, One-Way ANOVA, F-calculated, F-tabulated, P-value, Least Significant Difference (LSD), and superscript letter groupings. Designed for students, researchers, lecturers, and professionals in fisheries, agriculture, biology, food science, and other scientific fields.
+</p>
+
+
+
+<div id="groupsContainer">
+
+
+<div class="group">
+
+<h3 class="treatmentNumber">
+Treatment 1
+</h3>
+
+
+<input
+type="text"
+class="groupName"
+placeholder="Treatment name"
+>
+
+
+<textarea
+class="dataInput"
+placeholder="Example:
+10, 12, 15
+
+or
+
+10 12 15
+
+or
+
+10
+12
+15">
+</textarea>
+
+
+<button class="removeGroup">
+Remove
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="group">
+
+<h3 class="treatmentNumber">
+Treatment 2
+</h3>
+
+
+<input
+type="text"
+class="groupName"
+placeholder="Treatment name"
+>
+
+
+<textarea
+class="dataInput"
+placeholder="Enter replicate values"></textarea>
+
+
+<button class="removeGroup">
+Remove
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="control-buttons">
+
+
+<button id="addGroup">
++ Add Treatment Group
+</button>
+
+
+<button id="exampleData">
+Load Example Data
+</button>
+
+
+<button id="clearAll">
+Clear All
+</button>
+
+
+</div>
+
+
+
+<br>
+
+
+<label for="alpha">
+Significance Level (α):
+</label>
+
+
+<select id="alpha">
+
+<option value="0.05">
+0.05
+</option>
+
+
+<option value="0.01">
+0.01
+</option>
+
+
+</select>
+
+
+
+<br><br>
+
+
+
+<button id="analyze">
+Run ANOVA Analysis
+</button>
+
+<button id="exportCSV">
+Export Results (Excel)
+</button>
+
+
+<div id="results">
+
+</div>
+
+
+<div class="info-section">
+
+<h2>What is One-Way ANOVA?</h2>
+
+<p>
+One-way Analysis of Variance (ANOVA) is a statistical test used to determine whether there is a significant difference between the means of three or more independent groups or treatments.
+</p>
+
+<p>
+It compares the variation between groups with the variation within groups to determine whether observed differences among treatment means are statistically significant.
+</p>
+
+
+<h2>How to Use This Calculator</h2>
+
+<ol>
+
+<li>Add the required number of treatment groups.</li>
+
+<li>Enter the treatment name and replicate values for each group.</li>
+
+<li>Select your significance level (α).</li>
+
+<li>Click the "Run ANOVA Analysis" button.</li>
+
+<li>View Mean ± SD, ANOVA table, LSD test results, pairwise comparisons (for unequal replicates), and superscript letter groupings.</li>
+
+</ol>
+
+
+<h2>Understanding the Results</h2>
+
+<p>
+<strong>F-calculated:</strong> The ratio of variation between treatments to variation within treatments. It is used to determine whether differences among treatment means are statistically significant.
+</p>
+
+<p>
+<strong>F-tabulated:</strong> The critical value obtained from the F-distribution based on the selected significance level and degrees of freedom.
+</p>
+
+<p>
+<strong>P-value:</strong> Indicates the probability of observing the obtained differences if there is actually no significant difference among treatment means. A smaller P-value suggests stronger evidence of significant differences.
+</p>
+
+
+<h2>LSD Test and Superscript Letters</h2>
+
+<p>
+The Least Significant Difference (LSD) test is a post-hoc mean comparison method performed after One-Way ANOVA to determine which specific treatment means are significantly different from each other.
+</p>
+
+<p>
+For equal replicates, the calculator calculates one LSD value using the common number of replicates across all treatments.
+</p>
+
+<p>
+For unequal replicates, the calculator automatically performs pairwise LSD comparisons between treatments (for example, Treatment A vs Treatment B, Treatment A vs Treatment C, and Treatment B vs Treatment C) using the replicate numbers of the compared treatments.
+</p>
+
+<p>
+Treatments sharing the same superscript letter are not significantly different, while treatments with different superscript letters are significantly different.
+</p>
+
+
+<h2>Replication Types Supported</h2>
+
+<p>
+<strong>Equal Replicates:</strong> All treatment groups contain the same number of observations. The calculator applies the equal-replicate LSD formula and reports a single LSD value.
+</p>
+
+<p>
+<strong>Unequal Replicates:</strong> Treatment groups contain different numbers of observations. The calculator applies pairwise LSD calculations and provides a comparison table showing mean difference, LSD value, and significance decision for each treatment comparison.
+</p>
+
+
+<h2>Example Dataset</h2>
+
+<p>
+<strong>Treatment A:</strong> 10, 12, 14
+</p>
+
+<p>
+<strong>Treatment B:</strong> 20, 22, 24
+</p>
+
+<p>
+<strong>Treatment C:</strong> 30, 32, 34
+</p>
+
+
+<h2>Frequently Asked Questions</h2>
+
+<p>
+<strong>How many treatments can I analyze?</strong><br>
+You can analyze multiple treatment groups as long as valid replicate values are provided for each group.
+</p>
+
+<p>
+<strong>Can I use different numbers of replicates?</strong><br>
+Yes. The calculator supports both equal and unequal replicate numbers. For unequal replicates, pairwise LSD comparisons are automatically calculated between treatment groups.
+</p>
+
+<p>
+<strong>What does the superscript letter mean?</strong><br>
+Superscript letters show statistical grouping after LSD analysis. Treatments with the same letter are not significantly different, while treatments with different letters are significantly different.
+</p>
+
+<p>
+<strong>What significance level can I use?</strong><br>
+The calculator supports common significance levels such as α = 0.05 and α = 0.01 for statistical testing.
+</p>
+
+</div>
+
+<footer>
+
+<div class="footer-links">
+
+<a href="about.html">About</a>
+
+<a href="privacy-policy.html">Privacy Policy</a>
+
+<a href="contact.html">Contact</a>
+
+<a href="terms.html">Terms</a>
+
+</div>
+
+
+<p>
+Built with ❤️ by
+<a href="https://wa.me/2347072036842" target="_blank">
+Teegreen Tech
+</a>
+</p>
+
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jstat/1.9.6/jstat.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+<script src="anova.js"></script>
+
+<script src="lsd.js"></script>
+
+<script src="export.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
